@@ -1,1 +1,1 @@
-Welcome to the ifes-ce-server wiki!
+Especificação da API do servidor
